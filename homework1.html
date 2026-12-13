@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+     <title>this is fe's website</title>
+     <style>
+      body{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+        text-align: center;
+        margin-top: 20px;
+        background-color: lightgray;
+      }
+     </style>
+    </head>
+    <body>
+        <h1>Hello im fe.</h1>
+        <h2>Congratulations! Come and complete this challenge about Chinese internet memes!</h2>
+        <h3>What sounds might this picture produce?</h3>
+        <h4>(Please enter English content.)</h4>
+        <img src="bibilabu.png" style="width: 150px;">
+        <br><br>
+        <input id="answerA" type="text">
+        <button onclick="checkAnswerA()">提交</button>
+       <div id="resultA"></div>
+       <script>
+       function checkAnswerA(){
+        var input=document.getElementById("answerA").value;
+        var result=document.getElementById("resultA")
+        if(input=='bibilabu'){
+          result.innerHTML='success';
+        }
+        else{
+          result.innerHTML='fail'
+       }
+      }
+       </script>
+    <br><br>
+      <img src="bababoyi.png" style="width: 150px;">
+      <br><br>
+      <input id="answerB" type="text">
+      <button onclick="checkAnswerB()">提交</button>
+      <div id="resultB"></div>
+      <script>
+        function checkAnswerB(){
+          var input=document.getElementById("answerB").value;
+          var result=document.getElementById("resultB")
+          if(input==='bababoyi'){
+            result.innerHTML='success'
+          }
+          else{
+            result.innerHTML='fail';
+          }
+        }
+        </script>
+      </body>
+</html>
+
+<!--如果想让内容先不可见，有一个属性大致叫unseen, disabled-->
